@@ -71,6 +71,12 @@ XML
     <cache-path name="app_cache" path="." />
     <external-path name="external_files" path="." />
 </paths>
+
+for IOS
+<key>UISupportsDocumentBrowser</key>
+<true/>
+<key>LSSupportsOpeningDocumentsInPlace</key>
+<true/>
 Usage Guide
 1. Initialize the Package
 Initialize the package exactly once during app startup inside your main() function to bind your custom platform channel naming architecture:

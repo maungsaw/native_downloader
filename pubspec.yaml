@@ -37,6 +37,8 @@ flutter:
       android:
         package: com.sawhtunaung.native_downloader
         pluginClass: NativeDownloaderPlugin
+      ios:
+        pluginClass: NativeDownloaderPlugin
 
   # To add assets to your plugin package, add an assets section, like this:
   # assets:
